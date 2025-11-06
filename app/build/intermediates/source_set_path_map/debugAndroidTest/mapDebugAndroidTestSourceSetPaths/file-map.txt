@@ -1,0 +1,5 @@
+com.streamplayer.test.app-androidTest-0 C:\Users\Vin\StreamPlayer\app\build\generated\res\resValues\androidTest\debug
+com.streamplayer.test.app-updated_navigation_xml-1 C:\Users\Vin\StreamPlayer\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.streamplayer.test.app-mergeDebugAndroidTestResources-2 C:\Users\Vin\StreamPlayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.streamplayer.test.app-mergeDebugAndroidTestResources-3 C:\Users\Vin\StreamPlayer\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.streamplayer.test.app-debugAndroidTest-4 C:\Users\Vin\StreamPlayer\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

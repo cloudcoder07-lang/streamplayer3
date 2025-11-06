@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.streamplayer.app-debug-65:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.streamplayer.app-main-67:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/layout_fragment_audio.xml.flat",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_audio.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/layout_fragment_video.xml.flat",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_video.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/drawable_ic_fullscreen_exit.xml.flat",
+        "source": "com.streamplayer.app-main-67:/drawable/ic_fullscreen_exit.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/layout_activity_main.xml.flat",
+        "source": "com.streamplayer.app-main-67:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/drawable_ic_fullscreen.xml.flat",
+        "source": "com.streamplayer.app-main-67:/drawable/ic_fullscreen.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/xml_network_security_config.xml.flat",
+        "source": "com.streamplayer.app-main-67:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/layout_custom_exo_controller.xml.flat",
+        "source": "com.streamplayer.app-main-67:/layout/custom_exo_controller.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/layout_exo_player_custom_controls.xml.flat",
+        "source": "com.streamplayer.app-main-67:/layout/exo_player_custom_controls.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/layout_fragment_equalizer.xml.flat",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_equalizer.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-debug-65:/layout_fragment_stream.xml.flat",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_stream.xml"
+    }
+]

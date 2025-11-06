@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.streamplayer.app-mergeDebugResources-64:/layout/custom_exo_controller.xml",
+        "source": "com.streamplayer.app-main-67:/layout/custom_exo_controller.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-mergeDebugResources-64:/layout/fragment_stream.xml",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_stream.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-mergeDebugResources-64:/layout/activity_main.xml",
+        "source": "com.streamplayer.app-main-67:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-mergeDebugResources-64:/layout/fragment_audio.xml",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_audio.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-mergeDebugResources-64:/layout/exo_player_custom_controls.xml",
+        "source": "com.streamplayer.app-main-67:/layout/exo_player_custom_controls.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-mergeDebugResources-64:/layout/fragment_video.xml",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_video.xml"
+    },
+    {
+        "merged": "com.streamplayer.app-mergeDebugResources-64:/layout/fragment_equalizer.xml",
+        "source": "com.streamplayer.app-main-67:/layout/fragment_equalizer.xml"
+    }
+]
